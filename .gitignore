@@ -1,0 +1,22 @@
+# Academic reports and working documents
+*.docx
+*.pdf
+*.zip
+24BAI*
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environments
+venv/
+env/
+ENV/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
